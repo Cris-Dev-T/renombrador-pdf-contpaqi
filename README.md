@@ -35,6 +35,13 @@ Si solo deseas usar la aplicación sin instalar Python:
 2. Descarga el archivo ejecutable `tu_programa.exe`.
 3. Haz doble clic para abrir la interfaz gráfica y comenzar a renombrar tus PDFs.
 
+## 🚀 Descarga e Instalación
+
+¿Quieres probar la aplicación de inmediato sin instalar Python ni ejecutar comandos? Descarga el ejecutable directo para Windows desde aquí:
+
+👉 [**Descargar Aplicación (.exe)**](https://github.com/Cris-Dev-T/renombrador-pdf-contpaqi/releases/download/v1.0.0/Renombrador_Ultimate.exe)
+
+
 ### Pasos en la interfaz:
 
 1.-Pulsas el boton de buscar la carpeta.
